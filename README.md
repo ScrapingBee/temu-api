@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://www.scrapingbee.com/">
-    <img src="REPLACE_WITH_SCREENSHOT_URL" alt="temu-api" />
+    <img src="assets/temu-api-banner.png" alt="temu-api" />
   </a>
 </p>
 
